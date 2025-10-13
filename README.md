@@ -26,9 +26,9 @@
 
 ### Блок-схема
 
-<img width="274" height="511" alt="image" src="https://github.com/user-attachments/assets/fd6c16a6-48ac-49d7-a6e7-77202d59b292" />
+<img width="338" height="513" alt="Block-chema3" src="https://github.com/user-attachments/assets/fccbbd32-59f4-483a-88ff-f9320f3b4e85" />
 
-https://github.com/VadimShushlebin/Lab04/blob/master/Block%20chema.png
+https://github.com/VadimShushlebin/lab03/blob/master/Block-chema3.png
 
 ## 2. Реализация программы
 
