@@ -33,8 +33,11 @@ https://github.com/VadimShushlebin/Lab04/blob/master/Block%20chema.png
 ## 2. Реализация программы
 
 ﻿#include <stdio.h>
+
 #include <locale.h>
+
 #include <math.h>
+
 int main()
 {
 
